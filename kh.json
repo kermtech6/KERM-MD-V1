@@ -144,7 +144,7 @@
     "SESSION_DB_URL": {
       "description": "required: Postgres, etc). don't remove it",
       "required": true,
-      "value": "postgresql://postgres:bWUDxAwYTgYZayqVdcZPsLJIvFgCfuoe@trolley.proxy.rlwy.net:14655/railway"
+      "value": "postgresql://postgres:vtRXIWnXPjathBpYFUFPwvaYYvBDoogp@caboose.proxy.rlwy.net:16131/railway"
     },
     "DATABASE_URL": {
       "description": "Optional: your own Postgres connection string (Supabase, Heroku Postgres, etc). Leave empty to deploy instantly using the bot's default shared database — no setup needed, but your sudo list, sticker commands, etc. won't be private to your deployment alone. Set this if you want your own isolated database.",
