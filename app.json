@@ -24,7 +24,7 @@
     },
     
     "PREFIX": {
-      "description": "paste your bot prefix note! Don't apply null please prefix.",
+      "description": "paste your bot prefix note! eg: .,!? or null to remove prefix",
       "required": true,
       "value": "."
     },
@@ -38,13 +38,13 @@
     "AUTO_VOICE": {
       "description": "Make it true if you want bot auto voice.",
       "required": true,
-      "value": "true"
+      "value": "false"
     }, 
 
     "AUTO_REPLY": {
       "description": "Make it true if you want bot auto reply.",
       "required": true,
-      "value": "true"
+      "value": "false"
     }, 
 
     "AUTO_STICKER": {
@@ -74,7 +74,7 @@
     "FAKE_RECORDING": {
       "description": "Make it true if you want bot fake record.",
       "required": true,
-      "value": "true"
+      "value": "false"
     },
 
     "AUTO_REACT": {
