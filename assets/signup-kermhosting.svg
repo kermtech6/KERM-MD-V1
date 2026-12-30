@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 64" width="340" height="64" role="img" aria-label="Sign up on KermHosting">
+  <defs>
+    <linearGradient id="btn" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#0F172A"/><stop offset=".55" stop-color="#1E3A8A"/><stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="kh" gradientUnits="userSpaceOnUse" x1="60" y1="340" x2="464" y2="60">
+      <stop stop-color="#2563EB"/><stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="khbg" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#1E3A8A"/><stop offset=".55" stop-color="#2563EB"/><stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  <clipPath id="clip"><rect width="340" height="64" rx="14"/></clipPath>
+  </defs>
+  <rect width="340" height="64" rx="14" fill="url(#btn)"/>
+  <g clip-path="url(#clip)"><rect x="-90" y="-10" width="55" height="84" fill="#fff" opacity="0.16" transform="skewX(-18)"><animate attributeName="x" values="-90;390;390" keyTimes="0;0.45;1" dur="3.6s" repeatCount="indefinite"/></rect></g>
+  <rect x="9" y="9" width="46" height="46" rx="12" fill="#fff"/>
+  <g transform="translate(11 11) scale(0.08203125)">
+    <rect width="512" height="512" rx="116" fill="url(#khbg)"/>
+    <g transform="translate(46 90) scale(0.8)">
+      <g fill="#fff"><circle cx="150" cy="250" r="90"/><circle cx="252" cy="180" r="128"/><circle cx="372" cy="248" r="92"/><rect x="150" y="230" width="222" height="110"/></g>
+      <path d="M178 184V300 M250 184L188 242L252 300 M298 184V300 M362 184V300 M298 242H362" fill="none" stroke="url(#kh)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <text x="68" y="30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#fff">Sign up on KermHosting</text>
+  <text x="68" y="49" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#DBEAFE">Create your account in minutes</text>
+</svg>

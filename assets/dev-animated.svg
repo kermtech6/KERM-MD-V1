@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="320" viewBox="0 0 880 320" role="img" aria-label="KERM-MD V1 developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050816"/>
+      <stop offset=".55" stop-color="#0a1430"/>
+      <stop offset="1" stop-color="#111c4a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset=".55" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2563eb" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#3b82f6" opacity=".16"/>
+    </pattern>
+    <clipPath id="card"><rect x="2" y="2" width="876" height="316" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="880" height="320" fill="url(#bg)"/>
+    <rect width="880" height="320" fill="url(#dots)"/>
+    <circle cx="705" cy="95" r="190" fill="url(#halo)">
+      <animate attributeName="opacity" values=".55;1;.55" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="90" cy="300" r="150" fill="url(#halo)" opacity=".6">
+      <animate attributeName="opacity" values=".35;.7;.35" dur="5s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- floating dev symbols -->
+    <g font-family="ui-monospace,Menlo,Consolas,monospace" font-weight="700">
+      <text x="500" y="58" font-size="22" fill="#38bdf8" opacity=".75">{ }
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="3.2s" repeatCount="indefinite"/>
+      </text>
+      <text x="812" y="250" font-size="20" fill="#a78bfa" opacity=".8">;</text>
+      <text x="30" y="42" font-size="18" fill="#38bdf8" opacity=".55">&lt;/&gt;
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 8;0 0" dur="3.8s" repeatCount="indefinite"/>
+      </text>
+    </g>
+
+    <!-- code window -->
+    <g>
+      <rect x="46" y="52" width="428" height="216" rx="18" fill="#0b1329" stroke="#2b3a6b" stroke-width="1.5"/>
+      <path d="M46 70 a18 18 0 0 1 18-18 h392 a18 18 0 0 1 18 18 v22 H46 z" fill="#101b3d"/>
+      <circle cx="72" cy="72" r="6" fill="#f87171"/>
+      <circle cx="94" cy="72" r="6" fill="#fbbf24"/>
+      <circle cx="116" cy="72" r="6" fill="#34d399"/>
+      <text x="140" y="78" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#94a3b8">kerm-md-v1 — index.js</text>
+
+      <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16.5">
+        <text x="72" y="126"><tspan fill="#34d399" font-weight="700">$</tspan><tspan fill="#e2e8f0"> deploy kerm-md-v1</tspan>
+          <animate attributeName="opacity" values="0;1;1;1" keyTimes="0;.08;.92;1" dur="6s" repeatCount="indefinite"/>
+        </text>
+        <text x="72" y="156"><tspan fill="#c084fc">const</tspan><tspan fill="#7dd3fc"> bot</tspan><tspan fill="#e2e8f0"> = </tspan><tspan fill="#c084fc">new</tspan><tspan fill="#fbbf24"> KermMD</tspan><tspan fill="#e2e8f0">();</tspan>
+          <animate attributeName="opacity" values="0;0;1;1;1" keyTimes="0;.14;.22;.92;1" dur="6s" repeatCount="indefinite"/>
+        </text>
+        <text x="72" y="186"><tspan fill="#7dd3fc">bot</tspan><tspan fill="#e2e8f0">.</tspan><tspan fill="#93c5fd">connect</tspan><tspan fill="#e2e8f0">(</tspan><tspan fill="#fda4af">SESSION_ID</tspan><tspan fill="#e2e8f0">);</tspan>
+          <animate attributeName="opacity" values="0;0;1;1;1" keyTimes="0;.3;.38;.92;1" dur="6s" repeatCount="indefinite"/>
+        </text>
+        <text x="72" y="216"><tspan fill="#7dd3fc">bot</tspan><tspan fill="#e2e8f0">.</tspan><tspan fill="#93c5fd">on</tspan><tspan fill="#e2e8f0">(</tspan><tspan fill="#86efac">'message'</tspan><tspan fill="#e2e8f0">, reply);</tspan>
+          <animate attributeName="opacity" values="0;0;1;1;1" keyTimes="0;.46;.54;.92;1" dur="6s" repeatCount="indefinite"/>
+        </text>
+        <text x="72" y="248"><tspan fill="#34d399" font-weight="700">&#10003; Online</tspan><tspan fill="#94a3b8"> — send </tspan><tspan fill="#e2e8f0" font-weight="700">.menu</tspan>
+          <animate attributeName="opacity" values="0;0;1;1;1" keyTimes="0;.62;.7;.92;1" dur="6s" repeatCount="indefinite"/>
+        </text>
+      </g>
+      <rect x="302" y="234" width="10" height="19" fill="#38bdf8">
+        <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- right identity -->
+    <g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="3.6s" repeatCount="indefinite"/>
+        <polygon points="676,38 724,66 724,122 676,150 628,122 628,66" fill="#0b1e4b" stroke="url(#accent)" stroke-width="3" stroke-linejoin="round"/>
+        <text x="676" y="112" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="40" font-weight="800" fill="#ffffff">&lt;/&gt;</text>
+      </g>
+      <text x="676" y="196" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="1" fill="#ffffff">KERM-MD V1</text>
+      <text x="676" y="224" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="6" fill="#38bdf8">DEVELOPER MODE</text>
+      <text x="676" y="250" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" fill="#a8b6d8">Built by KGTECH &#8226; Cameroon</text>
+
+      <g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13.5" font-weight="700">
+        <rect x="548" y="266" width="104" height="30" rx="15" fill="#0f2a1d" stroke="#14532d"/>
+        <circle cx="568" cy="281" r="5" fill="#22c55e">
+          <animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/>
+        </circle>
+        <text x="580" y="286" fill="#86efac">ONLINE</text>
+        <rect x="662" y="266" width="142" height="30" rx="15" fill="#101b3d" stroke="#2b3a6b"/>
+        <text x="733" y="286" text-anchor="middle" fill="#c7d2fe">WhatsApp Bot &#8226; 24/7</text>
+      </g>
+    </g>
+  </g>
+  <rect x="2" y="2" width="876" height="316" rx="24" fill="none" stroke="#2563eb" stroke-opacity=".45" stroke-width="2"/>
+</svg>

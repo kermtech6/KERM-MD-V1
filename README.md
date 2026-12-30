@@ -1,227 +1,260 @@
-`© •  LORD KERM TECH 💫🤍`
-
-----------
-
-**♦️WELCOME TO KERM-MD-V1 𝐏𝐑𝐎𝐉𝐄𝐂𝐓 𝐓𝐇𝐈𝐒 𝐏𝐑𝐎𝐉𝐄𝐂𝐓 𝐂𝐑𝐄𝐀𝐓𝐄𝐃 𝐓𝐎 𝐔𝐒𝐄 KERM-MD-V1 𝐁𝐀𝐈𝐋𝐘𝐒,𝐓𝐇𝐈𝐒 𝐏𝐑𝐎𝐉𝐄𝐂𝐓 𝐈𝐒 𝐍𝐎𝐖 𝐀𝐋𝐋𝐎𝐖𝐄𝐃 𝐓𝐎 𝐔𝐒𝐄 𝐖𝐈𝐓𝐇𝐎𝐔𝐓 𝐀𝐍𝐘 𝐁𝐔𝐆♦️**
-
------------
-
-<img src="https://i.imgur.com/dBaSKWF.gif" height="90" width="100%">
-
------------
-
-### <br>  ❖ KERM-MD-V1 ❖
-**`USE THIS LINK 🔗 FOR OTHER 🍽️ PLATFORMS TO DEPLOY KERM-MD-V1 🩶`**
-
-```
-https://github.com/kermtech6/KERM-MD-V1
-```
--------
-
-> **KERM-MD-V1 VERSION ➜ `2.0 ♻️`**
---------
-
-<img src="https://i.imgur.com/dBaSKWF.gif" height="90" width="100%">
-
------------
-
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=25&duration=4000&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=KERM-MD-V1;+WHATSAPP+BOT;MULTI-DEVICE+SUPPORT;POWERED+BY+KERM+TECH;FAST++SECURE++RELIABLE" alt="Animated Typing SVG" />
-</p>
-
 <div align="center">
-  <a href="https://github.com/kermtech6/followers"><img title="Followers" src="https://img.shields.io/github/followers/kermtech6?color=EB5406&style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://github.com/kermtech6/KERM-MD-V1/stargazers/"><img title="Stars" src="https://img.shields.io/github/stars/kermtech6/KERM-MD-V1?color=FFCE44&style=for-the-badge&logo=reverbnation&logoColor=white"></a>
-  <a href="https://github.com/kermtech6/KERM-MD-V1/network/members"><img title="Forks" src="https://img.shields.io/github/forks/kermtech6/KERM-MD-V1?color=FF007F&style=for-the-badge&logo=git&logoColor=white"></a>
-  <a href="https://github.com/kermtech6/KERM-MD-V1/"><img title="Size" src="https://img.shields.io/github/repo-size/kermtech6/KERM-MD-V1?style=for-the-badge&color=FFFF33&logo=docusign&logoColor=white"></a>
-  <a href="https://github.com/kermtech6/KERM-MD-V1/graphs/commit-activity"><img height="28" src="https://img.shields.io/badge/Maintained%3F-kermtech6-green.svg?style=for-the-badge&logo=gitpod&logoColor=white"></a>
+
+<img src="https://iili.io/BpC2NJj.jpg" alt="KERM-MD V1" width="220"/>
+
+# KERM-MD V1
+
+### The original WhatsApp bot by KGTECH 🇨🇲
+
+**KERM-MD V1 — multi-device, powerful, and deployable everywhere in minutes.**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=FF4500&center=true&vCenter=true&width=540&lines=Welcome+to+KERM-MD+V1;The+original+KERM+WhatsApp+Bot!;Deploy+on+KermHosting%2C+Railway%2C+Koyeb+%26+more;Developed+by+KGTECH" alt="Typing SVG"/>
+
+<br/>
+
+<a href="https://github.com/kermtech6/KERM-MD-V1/stargazers"><img title="Stars" src="https://img.shields.io/github/stars/kermtech6/KERM-MD-V1?color=yellow&style=for-the-badge&logo=github"/></a>
+<a href="https://github.com/kermtech6/KERM-MD-V1/network/members"><img title="Forks" src="https://img.shields.io/github/forks/kermtech6/KERM-MD-V1?color=green&style=for-the-badge&logo=github"/></a>
+<a href="https://github.com/kermtech6/"><img title="Followers" src="https://img.shields.io/github/followers/kermtech6?color=blue&style=for-the-badge&logo=github"/></a>
+<a href="https://github.com/kermtech6/KERM-MD-V1/"><img title="Repo size" src="https://img.shields.io/github/repo-size/kermtech6/KERM-MD-V1?style=for-the-badge&color=red&logo=github"/></a>
+<img title="Maintenance" src="https://img.shields.io/badge/Maintenance-YES-brightgreen?style=for-the-badge"/>
+<img title="WhatsApp" src="https://img.shields.io/badge/WhatsApp-Bot-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+<img title="Version" src="https://img.shields.io/badge/Version-2.0-7C3AED?style=for-the-badge"/>
+
+<br/><br/>
+
+<a href="https://kermhosting.site/bot/kerm-md-v1"><img title="KermHosting" src="https://img.shields.io/badge/KermHosting-Deploy-2563EB?style=flat-square"/></a>
+<a href="https://railway.com"><img title="Railway" src="https://img.shields.io/badge/Railway-Deploy-0B0D0E?style=flat-square&logo=railway&logoColor=white"/></a>
+<a href="https://www.koyeb.com"><img title="Koyeb" src="https://img.shields.io/badge/Koyeb-Deploy-121212?style=flat-square&logo=koyeb&logoColor=white"/></a>
+<a href="https://www.heroku.com"><img title="Heroku" src="https://img.shields.io/badge/Heroku-Deploy-430098?style=flat-square&logo=heroku&logoColor=white"/></a>
+<a href="#vps--pc"><img title="VPS" src="https://img.shields.io/badge/VPS-Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/></a>
+<a href="#pterodactyl-panel"><img title="Pterodactyl" src="https://img.shields.io/badge/Pterodactyl-Panel-0E7490?style=flat-square&logo=pterodactyl&logoColor=white"/></a>
+
+<br/><br/>
+
+<a href="https://kermhosting.site/bot/kerm-md-v1"><img src="assets/deploy-kermhosting.svg" alt="Deploy KERM-MD V1 on KermHosting" width="300"/></a>
+<a href="https://kermhosting.site/register?ref=KERM-RAYAN"><img src="assets/signup-kermhosting.svg" alt="Sign up on KermHosting" width="300"/></a>
+
+<br/><br/>
+
+<img src="assets/dev-animated.svg" alt="KERM-MD V1 developer" width="720"/><br/>
+<strong>KERM-MD V1 users</strong>
+
 </div>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=KERM-MD-V1&label=VISITORS&style=flat-square&color=0002FF" />
-</p>
-
----------
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Black+Ops+One&size=50&pause=1000&color=1BAFBAFF&center=true&width=810&height=100&lines=+KERM-MD-V1;IS+THE+UPDATE+VERSION;OF+KERM-MD-V1;BEST+MULTI+DEVICE+BOT;CREATED+BY+KERM+TECH" alt="Typing SVG" /></a>
-  </p>
-  
-
-  
-----
-
-![Image](https://raw.githubusercontent.com/kermtech6/logo/refs/heads/main/56C67450-A2D2-468E-B0CB-A76D4D48AE37.png)
-
-----
-
-<img src="https://i.imgur.com/dBaSKWF.gif" height="90" width="100%">
-
-----------
-
-### <br>01.  ❖ 𝐅𝐎𝐑𝐊 𝐓𝐇𝐈𝐒 𝐏𝐑𝐎𝐉𝐄𝐂𝐓 ❖
-
------------
-
-**`🔷 FORK 🍴 AND STAR ⭐ KERM-MD-V1 🔷`**
-
-  <a href="https://github.com/kermtech6/KERM-MD-V1/fork"><img title="KERM-MD-V1" src="https://img.shields.io/badge/FORK-KERM%20MD%20V1-BOTh?color=indigo&style=for-the-badge&logo=stackshare"></a>
-  
-### <br>02.  ❖ 𝐆𝐄𝐓 𝐘𝐎𝐔𝐑 𝐒𝐄𝐒𝐒𝐈𝐎𝐍-𝐈'𝐃 ❖
-
-`✠ IF YOU DON'T HAVE YOUR SESSION_ID SO U CAN GET IT CLICK ON SESSION_ID BUTTON AND PASTE YOUR NUMBER With COUNTRY CODE EXAMPLE:23765653xxxx✠`
-
-> **1. 🔷 𝐏𝐀𝐈𝐑 𝐖𝐄𝐁 𝐒𝐄𝐒𝐒𝐈𝐎𝐍-𝐈'𝐃 🔷**
-
-----------
-
-<p align="center">
-<a href='https://kerm-sessions-production-6e97.up.railway.app' target="_blank">
-  <img alt='Pairing Code' src='https://img.shields.io/badge/Get%20Session%20id-0000FF?style=for-the-badge&logo=opencv&logoColor=black'/>
-</a>
- 
-----------
-
-
 
 ---
 
-### <br>03.  ❖ KERM-MD-V1 DEPLOYEMENTS SOURCE'S ❖
+## 📑 Contents
+
+- [What is KERM-MD V1?](#-what-is-kerm-md-v1)
+- [Quick start](#-quick-start)
+- [Step 1 — Get your SESSION_ID](#-step-1--get-your-session_id)
+- [Step 2 — Choose your platform](#-step-2--choose-your-platform)
+- [Deploy guides](#-deploy-guides)
+- [Features](#-features)
+- [Configuration](#-configuration)
+- [Troubleshooting](#-troubleshooting)
+- [Community & support](#-community--support)
 
 ---
 
-<a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
+## 🤖 What is KERM-MD V1?
 
--------
+**KERM-MD V1** is the original KERM WhatsApp bot, built by **KGTECH** (Cameroon 🇨🇲)
+on Baileys multi-device. It turns your WhatsApp number into a full bot:
+downloads, stickers, AI, group protection, status automation and much more —
+with in-bot settings, sudo management and one-command updates.
 
-  <table>
-    <tr>
-      <td><a href="https://dashboard.heroku.com/new?template=https://github.com/kermtech6/KERM-MD-V1" target="_blank"><img src="https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white&labelColor=000000&color=00ffff"/></a></td>
-      <td><a href="https://kermhosting.site/bot?open=f9275be0-e361-42b4-8b78-3b1e0823b678" target="_blank"><img src="https://img.shields.io/badge/KermHosting-6971FF?style=for-the-badge&logo=robot&logoColor=white&labelColor=000000"/></a></td>
-    </tr>
-    <tr>
-      <td><a href="https://app.koyeb.com/services/deploy?type=git&repository=kermtech6/KERM-MD-V1" target="_blank"><img src="https://img.shields.io/badge/Koyeb-FF009D?style=for-the-badge&logo=koyeb&logoColor=white&labelColor=000000"/></a></td>
-      <td><a href="https://railway.app/new" target="_blank"><img src="https://img.shields.io/badge/Railway-FF8700?style=for-the-badge&logo=railway&logoColor=white&labelColor=000000"/></a></td>
-    </tr>
-    <tr>
-      <td><a href="https://dashboard.render.com/web/new" target="_blank"><img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white&labelColor=000000&color=00ffaa"/></a></td>
-      <td><a href="https://app.netlify.com/" target="_blank"><img src="https://img.shields.io/badge/Netlify-CC00FF?style=for-the-badge&logo=huggingface&logoColor=white&labelColor=000000"/></a></td>
-    </tr>
-  </table>
-</div>
+| ⚡ Fast | 🛡️ Protected | 🌍 Deploy anywhere | 🔄 Easy updates |
+|:---:|:---:|:---:|:---:|
+| Optimized commands, instant replies | Anticall, antispam, antilink, anti-bad-words | KermHosting, Railway, Koyeb, Heroku, VPS, Panel | `.checkupdate` + `.update` from WhatsApp |
 
-<table align="center">
-  <tr>
-    <td>
-      <a href="https://whatsapp.com/channel/0029VbCgEqc0bIdmRMLots12" target="_blank">
-        <img alt="View Workflow Codes" src="https://img.shields.io/badge/View-Workflow%20Codes-FF0076?style=for-the-badge&logo=githubactions&logoColor=white"/>
-      </a>
-    </td>
-  </tr>
-</table>  
+> ⭐ **Fork first:** click **Fork** on this repo, then deploy from your own fork so
+> you always control your deployment.
+>
+> [![Fork KERM-MD-V1](https://img.shields.io/badge/FORK-KERM%20MD%20V1-white?style=for-the-badge&logo=github)](https://github.com/kermtech6/KERM-MD-V1/fork)
+
+---
+
+## 🚀 Quick start
+
+```mermaid
+flowchart LR
+    A["1️⃣ Get your<br/>SESSION_ID"] --> B["2️⃣ Pick a<br/>platform"]
+    B --> C["3️⃣ Paste<br/>SESSION_ID"]
+    C --> D["4️⃣ Deploy"]
+    D --> E["5️⃣ Send .menu<br/>on WhatsApp ✅"]
+```
+
+That's it. **One session, one deploy, your bot is online.**
+
+---
+
+## 🔑 Step 1 — Get your SESSION_ID
+
+Open the official session generator and pair your WhatsApp number
+(international format with country code, e.g. `2376XXXXXXXX`):
 
 <div align="center">
-  <img src="https://github.com/kermtech6/KERM-MD-V1/blob/main/assets/techwave.gif?raw=true" width="100%"/>
+
+<a href="https://kerm-sessions-production-6e97.up.railway.app" target="_blank"><img alt="Get SESSION_ID" src="https://img.shields.io/badge/GET-SESSION__ID-1E3A8A?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
+
 </div>
 
--------------
+- Enter your number, then type the pairing code in WhatsApp → *Linked devices*.
+- Copy the `SESSION_ID` you receive. **Never share it with anyone** — it is the key to your WhatsApp account.
 
-**🔷 𝐍𝐎𝐓𝐄 🔷:-** ***𝐘𝐨𝐮 𝐜𝐚𝐧 𝐚𝐥𝐬𝐨 𝐂𝐨𝐩𝐲 𝐭𝐡𝐢𝐬 𝐰𝐨𝐫𝐤𝐟𝐞𝐥𝐥𝐨𝐰 𝐜𝐨𝐝𝐞 𝐢𝐟 𝐲𝐨𝐮 𝐰𝐚𝐧𝐭 𝐭𝐨 𝐮𝐬𝐞 𝐟𝐫𝐞𝐞 Kerm-𝐦𝐝 !! 𝐲𝐨𝐮 𝐦𝐮𝐬𝐭 𝐛𝐞 𝐧𝐞𝐞𝐝 𝐭𝐨 𝐜𝐫𝐞𝐚𝐭 𝐟𝐨𝐫𝐤 𝐨𝐟 𝐝𝐚𝐫𝐤-𝐬𝐢𝐥𝐞𝐧𝐜𝐞-𝐦𝐝 [20.0𝐱] 𝐜𝐨𝐝𝐞 𝐢𝐬 𝐡𝐞𝐫𝐞...***
+---
 
+## 🌐 Step 2 — Choose your platform
+
+| Platform | Method | Best for | Guide |
+|:---|:---|:---|:---|
+| <img src="https://img.shields.io/badge/KermHosting-2563EB?style=flat-square"/> | One-click bot hosting | Official hosting, made for KERM bots | [KermHosting ↓](#kermhosting) |
+| <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white"/> | Deploy from GitHub repo | Beginners, fast setup | [Railway ↓](#railway) |
+| <img src="https://img.shields.io/badge/Koyeb-121212?style=flat-square&logo=koyeb&logoColor=white"/> | Deploy from GitHub repo | Free instance | [Koyeb ↓](#koyeb) |
+| <img src="https://img.shields.io/badge/Heroku-430098?style=flat-square&logo=heroku&logoColor=white"/> | One-click deploy button | Classic PaaS deployment | [Heroku ↓](#heroku) |
+| <img src="https://img.shields.io/badge/VPS-FCC624?style=flat-square&logo=linux&logoColor=black"/> | Clone + pm2 on Ubuntu/Debian | Full control, best performance | [VPS ↓](#vps--pc) |
+| <img src="https://img.shields.io/badge/Pterodactyl-0E7490?style=flat-square&logo=pterodactyl&logoColor=white"/> | Node.js server on your panel | Hosting panels | [Panel ↓](#pterodactyl-panel) |
+
+---
+
+## 📦 Deploy guides
+
+### KermHosting
+
+**KermHosting — the official hosting for KERM bots.**
+Create your account, open the KERM-MD V1 page, paste your `SESSION_ID`, deploy. ✅
+
+1. **Sign up** on KermHosting: **[kermhosting.site/register?ref=KERM-RAYAN](https://kermhosting.site/register?ref=KERM-RAYAN)**
+2. **Deploy KERM-MD V1** from its official page: **[kermhosting.site/bot/kerm-md-v1](https://kermhosting.site/bot/kerm-md-v1)** — fill in your variables (`SESSION_ID` first) and start your bot.
+
+### Railway
+
+1. Go to [railway.com](https://railway.com) → **New Project** → **Deploy from GitHub repo** → select your `KERM-MD-V1` fork.
+2. Open the service → **Variables** → add your `SESSION_ID` (and the other variables you want, see [Configuration](#-configuration)).
+3. Deploy, watch the logs, then send `.menu` on WhatsApp. ✅
+
+<a href="https://railway.com/new" target="_blank"><img alt="Deploy on Railway" src="https://img.shields.io/badge/Deploy%20on-Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white"/></a>
+
+### Koyeb
+
+1. Go to [koyeb.com](https://www.koyeb.com) → **Create Web Service** → **GitHub** → select your `KERM-MD-V1` fork.
+2. Add your `SESSION_ID` in the environment variables.
+3. Deploy, then send `.menu` on WhatsApp. ✅
+
+<a href="https://app.koyeb.com/services/deploy?type=git&repository=kermtech6/KERM-MD-V1" target="_blank"><img alt="Deploy to Koyeb" src="https://img.shields.io/badge/Deploy%20to-Koyeb-121212?style=for-the-badge&logo=koyeb&logoColor=white"/></a>
+
+### Heroku
+
+Click the button, fill in your `SESSION_ID` in the form, and deploy.
+`app.json` already declares every variable. One dyno only.
+
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://dashboard.heroku.com/new?template=https://github.com/kermtech6/KERM-MD-V1)
+
+### VPS / PC
+
+Ubuntu/Debian with Node.js and pm2:
+
+```bash
+git clone https://github.com/kermtech6/KERM-MD-V1
+cd KERM-MD-V1
+npm install --legacy-peer-deps
+# create your .env with your SESSION_ID (see Configuration), then:
+npm start
 ```
-name: Node.js CI
 
-on:
-  push:
-    branches:
-      - main
-  pull_request:
-    branches:
-      - main
+Recommended: **2 vCPU / 2 GB RAM** minimum. Use `pm2 start index.js --name kerm-md-v1` to keep it running 24/7.
 
-jobs:
-  build:
+### Pterodactyl panel
 
-    runs-on: ubuntu-latest
+1. Create a **Node.js** server on your panel (**2 GB RAM / 2 GB disk** recommended).
+2. Clone this repo into the server files (or upload the files), then set the startup file to `index.js`.
+3. Add your `SESSION_ID` in the startup variables / `.env` and start the server.
+   First start runs `npm install`, so it takes a few minutes.
 
-    strategy:
-      matrix:
-        node-version: [20.x]
+---
 
-    steps:
-    - name: Checkout repository
-      uses: actions/checkout@v3
+## ✨ Features
 
-    - name: Set up Node.js
-      uses: actions/setup-node@v3
-      with:
-        node-version: ${{ matrix.node-version }}
+| Category | What's inside |
+|:---|:---|
+| 📥 **Downloads & media** | Fast media downloads, audio, video, stickers |
+| 🎨 **Stickers & images** | Sticker maker, auto-sticker, image tools, custom alive image |
+| 🤖 **AI** | Gemini image analysis and smart commands |
+| 🛡️ **Protection** | Anticall, antispam, antilink, anti-bad-words |
+| 👥 **Group management** | Admin tools and group automation |
+| 👁️ **Status automation** | Auto-read statuses, auto-react, auto-reply to statuses |
+| 📢 **Channel automation** | Auto-react to official channel posts |
+| 🎙️ **Auto features** | Auto-voice, auto-reply, always-online, fake recording |
+| ⚙️ **Settings in-bot** | `.settings` menu — every variable, managed from WhatsApp |
+| 👑 **Owner tools** | Sudo management (`.setsudo` / `.getsudo`), owner react |
+| 🔄 **Updates** | `.checkupdate` to check, `.update` to update from WhatsApp |
+| 👁️‍🗨️ **View-once** | `.vv` to recover view-once media |
 
-    - name: Install dependencies
-      run: npm install
+Send **`.menu`** on WhatsApp after deployment to discover every command.
 
-    - name: Start application
-      run: npm start
-```
+---
 
--------
+## ⚙️ Configuration
 
-## 👑 ✠ 𝐏𝐑𝐎𝐉𝐄𝐂𝐓 𝐎𝐖𝐍𝐄𝐑 ✠
+The essential variable:
 
-----------
-`HII DEARS FRIENDS IF YOU WANT ANY HELP SO YOU CAN CONTACT↘︎ WITH ME WIA WHATSAPP ITS ME ♡KERM TECH࿐➺`
+| Variable | Required | Description |
+|:---|:---:|:---|
+| `SESSION_ID` | ✅ | Your session from the [session generator](https://kerm-sessions-production-6e97.up.railway.app) (pairing code) |
+| `PREFIX` | — | Bot prefix, e.g. `.` — or `null` for no prefix |
+| `MODE` | — | `public`, `private`, `inbox` or `group` |
+| `BOT_NAME` | — | Your bot's name |
+| `OWNER_NUMBER` | — | Extra owner numbers, comma-separated, without `+` |
+| `ALIVE_IMG` / `ALIVE_MSG` | — | Custom alive image and message |
+| `AUTO_READ_STATUS`, `AUTO_REACT`, `ANTI_CALL`, `ANTI_SPAM`, `ANTI_LINK`… | — | Automations & protections, `true` / `false` |
+| `DATABASE_URL` | — | Optional: your own Postgres connection string |
+| `GEMINI_API_KEY` | — | Optional: for the Gemini image-analysis command |
 
----------
+Leave every other field in the deploy form at its default value —
+most settings can also be changed later from WhatsApp with `.settings`.
 
-<p align="">
-<a href='https://wa.me/+237659535227?text=*HII+SIR+I+NEDD+HELP!.+IM+MSG+YOU+FROM+KERM-+MD-+V1!!*' target="_blank"><img alt='Replit' src='https://img.shields.io/badge/ Whatsapp -25D366?style=for-the-badge&logo=whatsapp&logoColor=white'/< width=150 height=28/p></a> </a>
-<a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
+> 🔐 **Security:** your `SESSION_ID` gives full access to your WhatsApp account.
+> Never publish it, never send it to anyone — not even to "support".
 
+---
 
-## ⚖️ ✠ KERM-MD-V1 SUPPORT ✠
+## 🛠️ Troubleshooting
 
---------
-`✠ STAY CONNECTED WITH THE LATEST UPDATES AND COMMUNITY OF KERM-MD-V1 BY JOINING OUR OFFICIAL WHATSAPP CHANNEL.✠`
+| Problem | Solution |
+|:---|:---|
+| Bot doesn't reply | Check the platform logs, make sure the service is running, then send `.menu` again |
+| "Waiting for this message" | Generate a **fresh SESSION_ID**, replace the variable and redeploy once |
+| Session expired / logged out | Pair again on the [session generator](https://kerm-sessions-production-6e97.up.railway.app) and update `SESSION_ID` |
+| Two bots replying at once | Run **one instance only** per WhatsApp number |
+| Update the bot | Send `.checkupdate`, then `.update` on WhatsApp |
 
------------
+Still stuck? Ask in the official channel below. 👇
 
-[![WhatsApp Channel](https://img.shields.io/badge/JOIN-WHATSAAP%20CHANNEL-25D366?style=for-the-badge&logo=whatsapp)](https://whatsapp.com/channel/0029VbCgEqc0bIdmRMLots12)
+---
 
----------
+## 💬 Community & support
 
-***
+<div align="center">
 
-## <h2 align="left">⚠️ 𝐑𝐄𝐌𝐈𝐍𝐃𝐄𝐑 </h2>
-<p style="text-align: center; font-size: 1.2em;">
+<a href="https://whatsapp.com/channel/0029VbCgEqc0bIdmRMLots12" target="_blank"><img alt="WhatsApp channel" src="https://img.shields.io/badge/Official%20Channel-Follow-128C7E?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
+<a href="https://wa.me/+237659535227?text=*Hi+Kerm!+I+need+help+with+KERM-MD+V1!*" target="_blank"><img alt="WhatsApp support" src="https://img.shields.io/badge/Support-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
 
-- **𝐖𝐀𝐑𝐍𝐈𝐍𝐆 ⚠️:** KERM-MD-V1 IS NOT AFFILIATED WITH `WhatsApp Inc.`. USE IT AT YOUR OWN RISK 💨.
-- MISUSING THE BOT MAY RESULT IN YOUR `WhatsApp` ACCOUNT BEING BANNED.🚮 NOTE THAT YOU CAN ONLY UNBAN YOUR ACCOUNT ONCE.⚙️
-- I AM NOT RESPONSIBLE FOR ANY BANS OR MISUSE OF THE BOT.📥 PLEASE KEEP THIS WARNING IN MIND BEFORE PROCEEDING THANKS FOR USING KERM-MD-V1 ❤️♻️🔷.
+</div>
 
------------
+- 📢 **Official channel** — updates and announcements.
+- 🛠️ **Support** — message KGTECH on WhatsApp.
 
-<h2 align="left">ℹ️ 𝐍𝐎𝐓𝐈𝐂𝐄...</h2>
-<p style="text-align: center; font-size: 1.2em;">
-𝐍𝐎𝐓 𝐅𝐎𝐑 𝐒𝐀𝐋𝐄 🍽️- IF ANY PLUGIN'S CODE IS OBFUSCATED, YOU DO NOT HAVE PERMISSION TO EDIT IT IN ANY FORM.🚮 PLEASE REMEMBER TO GIVE CREDIT IF YOU ARE USING OR RE-UPLOADING MY PLUGINS/FILES. WISHING YOU A WONDERFUL DAY AHEAD! ♻️</p>
-  
---------
+---
 
- <br>
-<h2 align="center"> ⚠️ 𝐃𝐈𝐂𝐂𝐋𝐀𝐈𝐌𝐄𝐑 ⚠️
- </h2>
- 
- ---
+<div align="center">
 
-<h3 align="center">🔷 𝐃𝐎𝐍'𝐓 𝐔𝐒𝐄 KERM-MD-V1 𝐒𝐂𝐑𝐈𝐏𝐓 𝐖𝐈𝐓𝐇𝐎𝐔𝐓 𝐏𝐄𝐑𝐌𝐈𝐒𝐒𝐈𝐎𝐍 𝐎𝐅 𝐂𝐑𝐄𝐀𝐓𝐄𝐑  © KERM TECH 🔷
-</h3>
+### ⭐ Thank you for using KERM-MD V1!
 
-<br>
+Don't forget to leave a **⭐ star** on GitHub to support the project.
 
-```
-𝐓𝐇𝐀𝐍𝐊𝐒 𝐓𝐎𝐎 🔷 PRINCE TECH 𝐗 𝐓𝐄𝐀𝐌 𝐅𝐎𝐑 𝐂𝐑𝐄𝐀𝐓𝐄𝐃 𝐓𝐇𝐈𝐒 𝐔𝐍𝐈𝐐𝐔𝐄 𝐒𝐂𝐑𝐈𝐏𝐓❤️
-```
------
+**KGTECH — Innovation & technology at your fingertips! 🇨🇲**
 
-<img src="https://i.imgur.com/dBaSKWF.gif" height="90" width="100%">
+<sub>KERM-MD V1 is an independent project and is not affiliated with WhatsApp Inc. Use it responsibly and respect WhatsApp's Terms of Service. Misusing the bot may result in your WhatsApp account being banned — the creator is not responsible for bans or misuse.</sub>
 
------------
+</div>
