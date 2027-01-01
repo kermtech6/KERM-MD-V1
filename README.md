@@ -53,6 +53,7 @@
 - [Features](#-features)
 - [Configuration](#-configuration)
 - [Troubleshooting](#-troubleshooting)
+- [Create your own plugin with AI](#-create-your-own-plugin-with-ai)
 - [Community & support](#-community--support)
 
 ---
@@ -230,6 +231,16 @@ most settings can also be changed later from WhatsApp with `.settings`.
 | Update the bot | Send `.checkupdate`, then `.update` on WhatsApp |
 
 Still stuck? Ask in the official channel below. 👇
+
+---
+
+## 🧩 Create your own plugin with AI
+
+Want to build your own KERM-MD V1 plugin? Copy the official AI prompt and send it to your favourite AI — it already knows the KERM-MD V1 codebase, structure and rules:
+
+### 👉 [**AI Plugin Prompt — click here to open it**](PROMPT-PLUGIN.md)
+
+Fill in your plugin idea at the end of the prompt, and the AI will generate a plugin that fits KERM-MD V1 perfectly.
 
 ---
 
