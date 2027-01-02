@@ -81,6 +81,14 @@ Output: [text / image / audio / video / sticker / document]
 
 1. Copy the block above into your AI.
 2. Fill in `MY PLUGIN IDEA` at the end.
-3. The AI returns one complete file. Save it as `plugins/<command>.js` in the bot, restart/update the bot, then test the command.
+3. The AI returns one complete plugin file.
+4. Go to [gist.github.com](https://gist.github.com), create a **public Gist** named `<command>.js`, paste the plugin code into it, then copy the Gist link.
+5. Install it on your bot with the existing install command (owner / sudo only):
+
+   ```text
+   .install <gist link>
+   ```
+
+6. Test your new command.
 
 Brand: KG TECH — KERM-MD V1.
